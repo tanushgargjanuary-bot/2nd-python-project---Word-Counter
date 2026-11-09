@@ -1,14 +1,33 @@
-# 2nd-python-project---Word-Counter
-Made another ugly project, slowly learning new concepts while building
-The end goal output is the program must show, Number of Character(spaces included), Number of Words, Number of Vowels, after the user inputs a valid string/ sentence.
+# Python Word and Character Counter
 
-WHAT I LEARNED: 
-Splitting sentence with split function, 
-Counting vowels 
+A small command-line program that reads a sentence and reports its character count, word count, and vowel count.
 
-	count = 0
-	vowels = "AEIOUaeiou" # <---- This is the main component for logic
-	for i in sentence:
-		if i in vowels:
-			count += 1
-	print(f"There are {count} vowels")
+## Run
+
+Requires Python 3.
+
+```bash
+python Code
+```
+
+Enter a sentence when the program asks for input.
+
+## Output
+
+The program reports:
+- **Characters:** Total characters, including spaces.
+- **Words:** Number of items returned by Python's `split()`.
+- **Vowels:** Number of A, E, I, O, and U characters. The count is case-insensitive.
+
+## Learning goals
+
+This beginner project practises:
+- String input
+- `len()` and `split()`
+- `for` loops
+- Conditional checks
+- Counting values with a variable
+
+## Limitations
+
+This is a basic exercise. It does not perform advanced word tokenisation or punctuation handling.
